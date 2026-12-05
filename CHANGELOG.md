@@ -2,6 +2,14 @@
 
 All notable changes to TurboSSH. Dates are ISO-8601.
 
+## 2.7.1 — 2026-12-05
+
+- **TurboSSH is now SSH Central, and this is TurboSSH's last release.** Its
+  successor carries on from TurboSSH 2.7.0: `pip install sshcentral`,
+  github.com/nvnkennedy/sshcentral, nvnkennedy.github.io/sshcentral. This
+  release changes nothing but this notice (the README, the website) and the
+  version; the project is archived after it.
+
 ## 2.7.0 — 2026-11-26
 
 For test benches with head units: logins without a password, a Stop for every

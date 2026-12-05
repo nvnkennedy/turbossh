@@ -4,6 +4,16 @@
 [![Python](https://img.shields.io/pypi/pyversions/turbossh.svg)](https://pypi.org/project/turbossh/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
+> **TurboSSH is now SSH Central.** This project is archived and gets no more
+> updates; its successor, **SSH Central**, carries on from TurboSSH 2.7.0 (with a
+> new window layout and more):
+> `pip install sshcentral` ·
+> [github.com/nvnkennedy/sshcentral](https://github.com/nvnkennedy/sshcentral) ·
+> [nvnkennedy.github.io/sshcentral](https://nvnkennedy.github.io/sshcentral/).
+> Moving over: `import turbossh` becomes `import sshcentral`, the `turbossh…`
+> commands become `sshcentral…`. SSH Central keeps its own settings and saved
+> sessions, so it starts empty, and both can stay installed side by side.
+
 SSH, serial, and SFTP for people who work on embedded and automotive boxes all
 day. One toolkit, three ways to drive it: a **Python library** for your test
 framework, a **command-line tool** for scripts, and a **desktop GUI** with a
